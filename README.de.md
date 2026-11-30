@@ -50,14 +50,25 @@ Kalino ist für Anfänger gemacht, für Kinder wie für Erwachsene. Vorwissen br
 ## Bilder
 
 <p align="center">
-  <img src="docs/images/explanation.gif" width="220" alt="Trickfilm-Erklärung: Nuqta macht aus einem leeren Bogen den arabischen Buchstaben Ba">
+  <img src="docs/images/store/de/1-karte.jpg" width="250" alt="Arabisch lernen auf einer Trickfilm-Reise: die gemalte Lernkarte">
   &nbsp;
-  <img src="docs/images/exercise.png" width="220" alt="Hörübung: Tippe auf den arabischen Buchstaben, den du hörst">
+  <img src="docs/images/store/de/2-uebung.jpg" width="250" alt="Neue Wörter mit Bildern: Wort lesen, passendes Bild wählen">
   &nbsp;
-  <img src="docs/images/flashcard.png" width="220" alt="Karteikarte mit dem arabischen Buchstaben Tha">
+  <img src="docs/images/store/de/3-alphabet.jpg" width="250" alt="Arabische Schrift Schritt für Schritt: einen Buchstaben im Wort finden">
 </p>
-<p align="center"><em>Trickfilm-Erklärung · Hörübung · Karteikarte</em><br>
-<sub>TestFlight-Beta, englische Oberfläche, Kurs „Arabisch für Englischsprachige“</sub></p>
+<p align="center">
+  <img src="docs/images/store/de/4-satz.jpg" width="250" alt="Erste Sätze aus Wortsteinen bauen">
+  &nbsp;
+  <img src="docs/images/store/de/5-buch.jpg" width="250" alt="Bücher, die dir vorlesen: die Bibliothek">
+  &nbsp;
+  <img src="docs/images/store/de/6-karteikarten.jpg" width="250" alt="Wiederholen im richtigen Moment: die Karteikarten">
+</p>
+<p align="center"><sub>Deutsche Oberfläche, Kurs „Arabisch für Deutschsprachige“</sub></p>
+
+<p align="center">
+  <img src="docs/images/explanation.gif" width="220" alt="Trickfilm-Erklärung: Nuqta macht aus einem leeren Bogen den arabischen Buchstaben Ba">
+</p>
+<p align="center"><em>Trickfilm-Erklärung in Bewegung</em></p>
 
 ## Datenschutz
 

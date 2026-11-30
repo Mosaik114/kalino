@@ -50,14 +50,25 @@ Kalino is made for beginners, both children and adults. You don't need any prior
 ## Screenshots
 
 <p align="center">
-  <img src="docs/images/explanation.gif" width="220" alt="Animated explanation: Nuqta turns an empty curve into the Arabic letter baa">
+  <img src="docs/images/store/en/1-karte.jpg" width="250" alt="Learn Arabic on an animated adventure: the illustrated learning map">
   &nbsp;
-  <img src="docs/images/exercise.png" width="220" alt="Listening exercise: tap the Arabic letter you hear">
+  <img src="docs/images/store/en/2-uebung.jpg" width="250" alt="New words with pictures: read the word and pick the matching picture">
   &nbsp;
-  <img src="docs/images/flashcard.png" width="220" alt="Flashcard with the Arabic letter thaa">
+  <img src="docs/images/store/en/3-alphabet.jpg" width="250" alt="Read Arabic script step by step: find a letter inside a word">
 </p>
-<p align="center"><em>Animated explanation · Listening exercise · Flashcard</em><br>
-<sub>TestFlight beta, English interface, course “Arabic for English speakers”</sub></p>
+<p align="center">
+  <img src="docs/images/store/en/4-satz.jpg" width="250" alt="Build your first sentences from word tiles">
+  &nbsp;
+  <img src="docs/images/store/en/5-buch.jpg" width="250" alt="Storybooks that read to you: the Library">
+  &nbsp;
+  <img src="docs/images/store/en/6-karteikarten.jpg" width="250" alt="Review at the right moment: the flashcard box">
+</p>
+<p align="center"><sub>English interface, course “Arabic for English speakers”</sub></p>
+
+<p align="center">
+  <img src="docs/images/explanation.gif" width="220" alt="Animated explanation: Nuqta turns an empty curve into the Arabic letter baa">
+</p>
+<p align="center"><em>Animated explanation in motion</em></p>
 
 ## Privacy
 

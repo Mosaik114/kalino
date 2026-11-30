@@ -24,7 +24,6 @@ Jeder neue Buchstabe und jedes neue Thema wird in einer kurzen Trickfilmszene vo
 
 Die Lektionen liegen auf einer gemalten Karte, die beim Lernen wächst. Der Himmel darüber folgt der echten Sonne und zeigt die aktuelle Mondphase.
 
-<p align="center"><img src="docs/images/explanation.gif" width="220" alt="Trickfilmszene: Nuqta macht aus einem leeren Bogen den arabischen Buchstaben Ba"><br><sub>Ausschnitt mit englischer Oberfläche</sub></p>
 
 ## Sätze, Bücher und Karteikarten
 

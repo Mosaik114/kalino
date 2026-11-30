@@ -24,7 +24,6 @@ Every new letter or topic is introduced in a short animated scene. Small exercis
 
 The lessons sit on an illustrated map that grows as you learn. The sky above it follows the real sun and shows the current phase of the moon.
 
-<p align="center"><img src="docs/images/explanation.gif" width="220" alt="Animated scene: Nuqta turns an empty curve into the Arabic letter baa"></p>
 
 ## Sentences, books and flashcards
 

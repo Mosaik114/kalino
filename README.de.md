@@ -1,98 +1,69 @@
 <div align="center">
 
-<img src="docs/images/icon.png" width="128" height="128" alt="App-Symbol von Kalino: Nuqta, ein goldener Tintenpunkt mit freundlichem Gesicht">
+<img src="docs/images/icon.png" width="112" height="112" alt="App-Symbol von Kalino">
 
 # Kalino
 
-**Arabisch oder Deutsch lernen auf dem iPhone, vom ersten Buchstaben bis zu den ersten echten Texten.**
-
-Eine gemalte, lebendige Welt, durch die dich Nuqta führt, ein kleiner goldener Tintenpunkt.
-
-![Stand: Beta über TestFlight](https://img.shields.io/badge/Stand-Beta%20%C3%BCber%20TestFlight-0f9d8a)
-![iPhone, iOS 18+](https://img.shields.io/badge/iPhone-iOS%2018%2B-1f2a44)
-![Oberfläche: 6 Sprachen](https://img.shields.io/badge/Oberfl%C3%A4che-6%20Sprachen-e8b400)
+Arabisch oder Deutsch auf dem iPhone lernen, mit kurzen Lektionen wie im Trickfilm.
 
 [English](README.md) · Deutsch
 
 </div>
 
----
+<img src="docs/images/banner/learn-de.jpg" alt="Drei Bildschirme aus Kalino: die gemalte Lernkarte, eine Wortübung mit Bildern und die Suche nach einem Buchstaben im arabischen Wort">
 
-## Was ist Kalino?
+Kalino bringt Anfängern Arabisch und Deutsch bei, Kindern wie Erwachsenen. Erklärt wird in deiner eigenen Sprache; zur Wahl stehen Deutsch, Englisch, Französisch, Türkisch, Spanisch und Arabisch. Wer Deutsch spricht, lernt Arabisch; wer Arabisch spricht, lernt Deutsch. Wer eine der vier anderen Sprachen spricht, kann zwischen beiden wählen.
 
-Kalino ist eine Sprachlern-App für das iPhone. Sie bringt dir **Arabisch** und **Deutsch** bei und erklärt alles in deiner eigenen Sprache: **Deutsch, Englisch, Französisch, Türkisch, Spanisch oder Arabisch**.
+Die Lektionen spielen in einer gemalten Welt. Dein Begleiter ist Nuqta, ein kleiner goldener Tintenpunkt, der sich in zwei oder drei Punkte teilen kann. So zeigt er dir, was die Punkte an arabischen Buchstaben bewirken.
 
-Kalino beginnt dort, wo Lesen beginnt. Im Arabischkurs heißt das: zuerst das ganze Alphabet mit den Formen der Buchstaben, ihren Verbindungen und den kleinen Vokalzeichen. Danach geht es weiter zu Wörtern, Alltagssätzen und kurzen Texten. Jedes neue Thema wird in einer kurzen Trickfilmszene vorgestellt, in kleinen, abwechslungsreichen Übungen gefestigt und später wiederholt.
+## So funktionieren die Lektionen
 
-## Für wen?
+Der Arabischkurs beginnt mit dem Alphabet: alle 28 Buchstaben, ihre Verbindungen, die Vokalzeichen und die Aussprache. Danach folgen Wörter, kurze Alltagsgespräche und einfache Grammatik. Der Deutschkurs beginnt gleich mit Wörtern und Sätzen.
 
-| Du sprichst | Du lernst |
-|---|---|
-| Deutsch | Arabisch |
-| Arabisch | Deutsch |
-| Englisch, Französisch, Türkisch oder Spanisch | Arabisch oder Deutsch |
+Jeder neue Buchstabe und jedes neue Thema wird in einer kurzen Trickfilmszene vorgestellt. Danach kommen kleine Übungen: hören, lesen, Wörter dem passenden Bild zuordnen und Sätze aus Wortsteinen bauen. Eine Erzählstimme lässt dich hören, wie Wörter und Sätze klingen.
 
-Kalino ist für Anfänger gemacht, für Kinder wie für Erwachsene. Vorwissen brauchst du nicht.
+Die Lektionen liegen auf einer gemalten Karte, die beim Lernen wächst. Der Himmel darüber folgt der echten Sonne und zeigt die aktuelle Mondphase.
 
-## Was die App kann
+<p align="center"><img src="docs/images/explanation.gif" width="220" alt="Trickfilmszene: Nuqta macht aus einem leeren Bogen den arabischen Buchstaben Ba"><br><sub>Ausschnitt mit englischer Oberfläche</sub></p>
 
-- **Das ganze arabische Alphabet:** jeder Buchstabe mit seinen Formen, den Verbindungen und den Vokalzeichen, jeweils erst in einer Trickfilmszene erklärt, dann geübt.
-- **Kurse Schritt für Schritt:** Arabisch geht nach dem Alphabet mit Stufe 1 weiter, in kurzen Ebenen mit Wörtern und Alltagssätzen. Der Deutschkurs beginnt mit den ersten drei Ebenen von Stufe 1.
-- **Ein gemalter Lernpfad:** Die Lektionen liegen auf einer gemalten Landkarte, eine nach der anderen.
-- **Abwechslungsreiche Übungen:** hören, erkennen, lesen und Sätze bauen, mit sofortiger, freundlicher Rückmeldung.
-- **Die Bibliothek:** kurze Lesestücke nach Niveau, etwa Notizen, Chats, Gespräche, Schilder und Rätsel. Tippst du auf ein Wort, siehst du seine Bedeutung und hörst es; auf Wunsch wird es zur Karteikarte.
-- **Karteikarten:** Sie kommen in wachsenden Abständen wieder; die Abstände kannst du selbst anpassen.
-- **Figuren und Kurzfilme:** Nuqta und weitere gemalte Figuren führen dich durch die Geschichte, mit kurzen Trickfilmen unterwegs.
-- **Faire Motivation:** Level, eine Tagesserie und bis zu drei Leben, die sich mit der Zeit wieder auffüllen. Münzen gibt es nur fürs Lernen, man kann sie nicht kaufen, und es gibt keine Überraschungskisten.
-- **Abo freiwillig:** Der Lernpfad geht auch ohne. *Kalino Ultra* bringt unbegrenzte Leben, unbegrenzt Karteikarten aus der Bibliothek, alle Artikel im Basar der App und alle Lernarten der Karteikarten.
-- **Barrierearm:** VoiceOver, „Bewegung reduzieren“ und eine vollständig gespiegelte Oberfläche auf Arabisch.
+## Sätze, Bücher und Karteikarten
 
-## Bilder
+<img src="docs/images/banner/read-de.jpg" alt="Drei weitere Bildschirme: einen Satz aus Wortsteinen bauen, ein illustriertes Buch in der Bibliothek und der Karteikasten">
 
-<p align="center">
-  <img src="docs/images/store/de/1-karte.jpg" width="250" alt="Arabisch lernen auf einer Trickfilm-Reise: die gemalte Lernkarte">
-  &nbsp;
-  <img src="docs/images/store/de/2-uebung.jpg" width="250" alt="Neue Wörter mit Bildern: Wort lesen, passendes Bild wählen">
-  &nbsp;
-  <img src="docs/images/store/de/3-alphabet.jpg" width="250" alt="Arabische Schrift Schritt für Schritt: einen Buchstaben im Wort finden">
-</p>
-<p align="center">
-  <img src="docs/images/store/de/4-satz.jpg" width="250" alt="Erste Sätze aus Wortsteinen bauen">
-  &nbsp;
-  <img src="docs/images/store/de/5-buch.jpg" width="250" alt="Bücher, die dir vorlesen: die Bibliothek">
-  &nbsp;
-  <img src="docs/images/store/de/6-karteikarten.jpg" width="250" alt="Wiederholen im richtigen Moment: die Karteikarten">
-</p>
-<p align="center"><sub>Deutsche Oberfläche, Kurs „Arabisch für Deutschsprachige“</sub></p>
+Mit den ersten Wörtern baust du bald ganze Sätze aus Wortsteinen. In der Bibliothek stehen illustrierte Bücher, die du Szene für Szene liest. Du kannst sie dir vorlesen lassen, zu jedem Satz gibt es eine Übersetzung, und tippst du ein Wort an, siehst du Bedeutung, Aussprache und Formen. Wörter, die du behalten willst, speicherst du mit einem Fingertipp als Karteikarte. Die Karten kommen in wachsenden Abständen wieder, immer dann, wenn sie fällig sind.
 
-<p align="center">
-  <img src="docs/images/explanation.gif" width="220" alt="Trickfilm-Erklärung: Nuqta macht aus einem leeren Bogen den arabischen Buchstaben Ba">
-</p>
-<p align="center"><em>Trickfilm-Erklärung in Bewegung</em></p>
+## Werbung, Belohnungen und Käufe
+
+Es gibt keine Werbung und keine Musik, nur leise Geräusche und die Erzählstimme. Kalino schickt keine drängelnden Mitteilungen.
+
+Du steigst im Level auf, hältst deine Tagesserie und sammelst Lernmünzen. Münzen kann man nicht kaufen. Du gibst sie im Basar aus, um Nuqta neu einzukleiden, und nichts dort hängt vom Zufall ab. In bewerteten Übungen hast du bis zu drei Leben, alle zwei Stunden kommt eins zurück.
+
+Beim ersten Start fragt Kalino, ob ein Kind oder ein Erwachsener lernt. Kinder sehen keine Abo-Angebote, und Käufe liegen hinter einer Elternschranke.
+
+Alphabet, Kurse und Bibliothek sind kostenlos. Das optionale Abo **Kalino Ultra** bringt unbegrenzte Leben, unbegrenzt Karteikarten aus der Bibliothek (ohne Abo bis zu 20 gleichzeitig), alle Lernarten beim freien Lernen mit Karteikarten, eigene Abstände für die Wiederholung und alle Artikel im Basar.
+
+## Barrierefreiheit
+
+Kalino unterstützt VoiceOver und „Bewegung reduzieren“. Ist Arabisch als Sprache der App eingestellt, läuft die ganze Oberfläche von rechts nach links.
 
 ## Datenschutz
 
-- **Kein Konto, kein Tracking, keine Analyse, keine Werbung und kein eigener Server.**
-- Dein Lernstand bleibt auf deinem iPhone. Wenn du iCloud nutzt, liegt eine Kopie in deiner **privaten** iCloud-Datenbank, damit du ihn auf ein neues Gerät mitnehmen kannst. Wir sehen ihn nicht.
-- Käufe laufen über den App Store. Die App erfährt nur, ob ein Abo aktiv ist.
+Kalino hat kein Konto, kein Tracking, keine Analyse und keinen eigenen Server. Dein Lernstand bleibt auf deinem iPhone. Wenn du iCloud nutzt, liegt eine Kopie in deiner privaten iCloud-Datenbank, damit du ihn auf ein neues Gerät mitnehmen kannst. Wir sehen ihn nicht. Käufe wickelt der App Store ab, Zahlungsdaten sieht Kalino nie.
 
-Alles Weitere: **[Datenschutzerklärung](https://mosaik114.github.io/loratu-rechtliches/datenschutz.html)**
+Alles Weitere steht in der [Datenschutzerklärung](https://mosaik114.github.io/loratu-rechtliches/datenschutz.html).
 
 ## Stand
 
-Kalino ist **noch nicht im App Store**. Version 1.0 ist in Vorbereitung, die Beta läuft über **TestFlight**.
-
-Die App braucht ein iPhone mit iOS 18 oder neuer.
+Kalino läuft derzeit als Beta über TestFlight. Die Veröffentlichung im App Store wird vorbereitet. Die App ist für das iPhone gemacht.
 
 ## Technik
 
-Kalino ist eine native iPhone-App in Swift und SwiftUI. Der Lernstand wird mit SwiftData gespeichert und über CloudKit abgeglichen, Käufe laufen über StoreKit 2. Welt und Figuren sind im Code gezeichnet, und die Lerninhalte liegen getrennt vom Code. Ein neues Sprachpaar ist also neuer Inhalt, kein neuer Code.
+Kalino ist eine native App in Swift und SwiftUI. Der Lernstand wird mit SwiftData gespeichert und über CloudKit abgeglichen, Käufe nutzen StoreKit 2. Welt und Figuren sind im Code gezeichnet. Die Lerninhalte liegen getrennt vom Code, ein neues Sprachpaar ist daher vor allem neuer Inhalt und kaum neuer Code.
 
-## Rechtliches
+Dieses Repository enthält nur diese Seite und ihre Bilder. Der Quellcode ist privat.
 
-- [Datenschutzerklärung](https://mosaik114.github.io/loratu-rechtliches/datenschutz.html)
-- [Impressum](https://mein.online-impressum.de/kalino/)
+## Kontakt und Rechtliches
 
----
+Kontaktdaten stehen im [Impressum](https://mein.online-impressum.de/kalino/).
 
-<sub>© 2026 Nerway Brothers. Alle Rechte vorbehalten. Dieses Repository stellt die App vor, der Quellcode ist privat. Kein Teil davon darf ohne Erlaubnis kopiert oder weitergegeben werden.</sub>
+<sub>© 2026 Nerway Brothers. Alle Rechte vorbehalten.</sub>

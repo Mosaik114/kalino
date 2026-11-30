@@ -1,98 +1,69 @@
 <div align="center">
 
-<img src="docs/images/icon.png" width="128" height="128" alt="Kalino app icon: Nuqta, a golden ink dot with a friendly face">
+<img src="docs/images/icon.png" width="112" height="112" alt="Kalino app icon">
 
 # Kalino
 
-**Learn Arabic or German on your iPhone, from the first letter to your first real texts.**
-
-A painted, animated world, guided by a little golden ink dot called Nuqta.
-
-![Status: beta on TestFlight](https://img.shields.io/badge/status-beta%20on%20TestFlight-0f9d8a)
-![Platform: iPhone, iOS 18+](https://img.shields.io/badge/iPhone-iOS%2018%2B-1f2a44)
-![Interface: 6 languages](https://img.shields.io/badge/interface-6%20languages-e8b400)
+Learn Arabic or German on your iPhone with short animated lessons.
 
 English · [Deutsch](README.de.md)
 
 </div>
 
----
+<img src="docs/images/banner/learn-en.jpg" alt="Three screens from Kalino: the illustrated learning map, a word exercise with pictures, and finding a letter inside an Arabic word">
 
-## What is Kalino?
+Kalino teaches Arabic and German to beginners, children and adults alike. The explanations are written in your own language; you can choose from German, English, French, Turkish, Spanish and Arabic. German speakers learn Arabic, Arabic speakers learn German, and speakers of the other four languages can choose either.
 
-Kalino is a language-learning app for iPhone. It teaches **Arabic** and **German**, and it explains everything in your own language: **German, English, French, Turkish, Spanish or Arabic**.
+The lessons take place in a painted world. Your guide is Nuqta, a small golden ink dot who can split into two or three dots. That is how he shows what the dots do in Arabic letters.
 
-Kalino starts where reading starts. In the Arabic course that means the full alphabet: letter shapes, how letters join, and the small vowel marks. From there, the courses move on to words, everyday sentences and short texts. Each new idea is introduced in a short animated scene, practised in small, varied exercises and brought back for review later.
+## How the lessons work
 
-## Who is it for?
+The Arabic course begins with the alphabet: all 28 letters, how they join, the vowel marks and pronunciation. After that come words, short everyday conversations and simple grammar. The German course starts directly with words and sentences.
 
-| You speak | You learn |
-|---|---|
-| German | Arabic |
-| Arabic | German |
-| English, French, Turkish or Spanish | Arabic or German |
+Every new letter or topic is introduced in a short animated scene. Small exercises follow: listening, reading, matching words to pictures and building sentences from word tiles. A narrator lets you hear how the words and sentences sound.
 
-Kalino is made for beginners, both children and adults. You don't need any prior knowledge.
+The lessons sit on an illustrated map that grows as you learn. The sky above it follows the real sun and shows the current phase of the moon.
 
-## Features
+<p align="center"><img src="docs/images/explanation.gif" width="220" alt="Animated scene: Nuqta turns an empty curve into the Arabic letter baa"></p>
 
-- **The complete Arabic alphabet.** Every letter, its forms, how letters join and the vowel marks, each explained in an animated scene before you practise it.
-- **Step-by-step courses.** After the alphabet, Arabic continues with Stage 1, built from short levels of words and everyday sentences. The German course starts with the first three levels of Stage 1.
-- **A painted learning path.** Lessons sit on an illustrated map, one step after another.
-- **Varied exercises.** Listening, recognising, reading and sentence-building tasks with instant, friendly feedback.
-- **The Library.** Short, graded reading pieces such as notes, chats, dialogues, signs and puzzles. Tap a word to see its meaning and hear it, and keep it as a flashcard.
-- **Flashcards.** Cards come back at increasing intervals, and you can adjust them yourself.
-- **Characters and short films.** Nuqta and a cast of illustrated characters lead you through the story, with short animated films along the way.
-- **Fair motivation.** Player levels, a daily streak and up to three lives that refill over time. Coins are earned only by learning; they can't be bought, and there are no loot boxes.
-- **Optional subscription.** The learning path works without it. *Kalino Ultra* adds unlimited lives, unlimited flashcards from the Library, every item in the in-app bazaar and every flashcard mode.
-- **Accessible.** VoiceOver labels, Reduce Motion support and a full right-to-left interface in Arabic.
+## Sentences, books and flashcards
 
-## Screenshots
+<img src="docs/images/banner/read-en.jpg" alt="Three more screens: building a sentence from word tiles, an illustrated book in the library, and the flashcard box">
 
-<p align="center">
-  <img src="docs/images/store/en/1-karte.jpg" width="250" alt="Learn Arabic on an animated adventure: the illustrated learning map">
-  &nbsp;
-  <img src="docs/images/store/en/2-uebung.jpg" width="250" alt="New words with pictures: read the word and pick the matching picture">
-  &nbsp;
-  <img src="docs/images/store/en/3-alphabet.jpg" width="250" alt="Read Arabic script step by step: find a letter inside a word">
-</p>
-<p align="center">
-  <img src="docs/images/store/en/4-satz.jpg" width="250" alt="Build your first sentences from word tiles">
-  &nbsp;
-  <img src="docs/images/store/en/5-buch.jpg" width="250" alt="Storybooks that read to you: the Library">
-  &nbsp;
-  <img src="docs/images/store/en/6-karteikarten.jpg" width="250" alt="Review at the right moment: the flashcard box">
-</p>
-<p align="center"><sub>English interface, course “Arabic for English speakers”</sub></p>
+Once you know your first words, you build whole sentences from word tiles. The library holds illustrated books you read scene by scene. They can be read aloud, every sentence has a translation, and tapping a word shows its meaning, pronunciation and forms. Words you want to keep become flashcards with one tap. Flashcards use spaced repetition, so each card comes back when it is due.
 
-<p align="center">
-  <img src="docs/images/explanation.gif" width="220" alt="Animated explanation: Nuqta turns an empty curve into the Arabic letter baa">
-</p>
-<p align="center"><em>Animated explanation in motion</em></p>
+## Ads, rewards and purchases
+
+There are no ads and no music, only quiet sounds and the narrator's voice. Kalino doesn't send nagging notifications.
+
+You level up, keep a daily streak and collect learning coins. Coins cannot be bought; you spend them in the bazaar to dress up Nuqta, and nothing there is left to chance. In graded exercises you have up to three lives, and one comes back every two hours.
+
+When Kalino is first opened, it asks whether a child or an adult is learning. Children never see subscription offers, and purchases are behind a parental gate.
+
+The alphabet, the courses and the library are free. The optional subscription, **Kalino Ultra**, adds unlimited lives, unlimited flashcards from the library (up to 20 at a time without it), every study mode in free flashcard practice, custom review intervals and every item in the bazaar.
+
+## Accessibility
+
+Kalino supports VoiceOver and Reduce Motion. With Arabic as the app language, the whole interface runs right to left.
 
 ## Privacy
 
-- **No account, no tracking, no analytics, no ads and no server of our own.**
-- Your progress stays on your iPhone. If you use iCloud, a copy is kept in your **private** iCloud database so it can move with you to a new device. We can't see it.
-- Purchases run through the App Store. The app only learns whether a subscription is active.
+Kalino has no account, no tracking, no analytics and no server of its own. Your progress stays on your iPhone, and if you use iCloud, a copy is kept in your private iCloud database so you can move to a new device. We cannot see it. Purchases are handled by the App Store, and Kalino never sees your payment details.
 
-Full details: **[Privacy policy](https://mosaik114.github.io/loratu-rechtliches/datenschutz.html)** (in German)
+The full [privacy policy](https://mosaik114.github.io/loratu-rechtliches/datenschutz.html) is in German.
 
 ## Status
 
-Kalino is **not on the App Store yet**. Version 1.0 is being prepared, and the beta runs on **TestFlight**.
+Kalino is in beta on TestFlight. The App Store release is being prepared. The app is made for iPhone.
 
-Requires an iPhone with iOS 18 or later.
+## Technical notes
 
-## Under the hood
+Kalino is a native app written in Swift and SwiftUI. Progress is stored with SwiftData and synced through CloudKit, and purchases use StoreKit 2. The world and its characters are drawn in code. Lesson content is kept apart from the app code, so adding a language pair is mostly a matter of content, not code.
 
-Kalino is a native iPhone app written in Swift and SwiftUI. Learning progress is stored with SwiftData and synced via CloudKit; purchases use StoreKit 2. The world and the characters are drawn in code, and the lesson content is kept separate from the app code, so a new language pair is new content rather than new code.
+This repository holds only this page and its images. The source code is private.
 
-## Legal
+## Contact and legal
 
-- [Privacy policy](https://mosaik114.github.io/loratu-rechtliches/datenschutz.html)
-- [Legal notice (Impressum)](https://mein.online-impressum.de/kalino/)
+Contact details are in the [legal notice (Impressum)](https://mein.online-impressum.de/kalino/).
 
----
-
-<sub>© 2026 Nerway Brothers. All rights reserved. This repository presents the app; the source code is private. No part of it may be copied or redistributed without permission.</sub>
+<sub>© 2026 Nerway Brothers. All rights reserved.</sub>

@@ -40,7 +40,7 @@ Kalino is made for beginners, both children and adults. You don't need any prior
 - **Step-by-step courses.** After the alphabet, Arabic continues with Stage 1, built from short levels of words and everyday sentences. The German course starts with the first three levels of Stage 1.
 - **A painted learning path.** Lessons sit on an illustrated map, one step after another.
 - **Varied exercises.** Listening, recognising, reading and sentence-building tasks with instant, friendly feedback.
-- **The Library.** Short, graded reading pieces such as short notes, chats, dialogues, signs and puzzles. Tap a word to see its meaning and hear it, and keep it as a flashcard.
+- **The Library.** Short, graded reading pieces such as notes, chats, dialogues, signs and puzzles. Tap a word to see its meaning and hear it, and keep it as a flashcard.
 - **Flashcards.** Cards come back at increasing intervals, and you can adjust them yourself.
 - **Characters and short films.** Nuqta and a cast of illustrated characters lead you through the story, with short animated films along the way.
 - **Fair motivation.** Player levels, a daily streak and up to three lives that refill over time. Coins are earned only by learning; they can't be bought, and there are no loot boxes.

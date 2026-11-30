@@ -41,7 +41,7 @@ Kalino ist für Anfänger gemacht, für Kinder wie für Erwachsene. Vorwissen br
 - **Ein gemalter Lernpfad:** Die Lektionen liegen auf einer gemalten Landkarte, eine nach der anderen.
 - **Abwechslungsreiche Übungen:** hören, erkennen, lesen und Sätze bauen, mit sofortiger, freundlicher Rückmeldung.
 - **Die Bibliothek:** kurze Lesestücke nach Niveau, etwa Notizen, Chats, Gespräche, Schilder und Rätsel. Tippst du auf ein Wort, siehst du seine Bedeutung und hörst es; auf Wunsch wird es zur Karteikarte.
-- **Karteikarten:** Sie kommen in wachsenden Abständen wieder, die du selbst einstellen kannst.
+- **Karteikarten:** Sie kommen in wachsenden Abständen wieder; die Abstände kannst du selbst anpassen.
 - **Figuren und Kurzfilme:** Nuqta und weitere gemalte Figuren führen dich durch die Geschichte, mit kurzen Trickfilmen unterwegs.
 - **Faire Motivation:** Level, eine Tagesserie und bis zu drei Leben, die sich mit der Zeit wieder auffüllen. Münzen gibt es nur fürs Lernen, man kann sie nicht kaufen, und es gibt keine Überraschungskisten.
 - **Abo freiwillig:** Der Lernpfad geht auch ohne. *Kalino Ultra* bringt unbegrenzte Leben, unbegrenzt Karteikarten aus der Bibliothek, alle Artikel im Basar der App und alle Lernarten der Karteikarten.
@@ -62,7 +62,7 @@ Kalino ist für Anfänger gemacht, für Kinder wie für Erwachsene. Vorwissen br
 ## Datenschutz
 
 - **Kein Konto, kein Tracking, keine Analyse, keine Werbung und kein eigener Server.**
-- Dein Lernstand bleibt auf deinem iPhone. Wenn du iCloud nutzt, liegt eine Kopie in deiner **privaten** iCloud-Datenbank, damit er mit auf ein neues Gerät kommt. Wir sehen ihn nicht.
+- Dein Lernstand bleibt auf deinem iPhone. Wenn du iCloud nutzt, liegt eine Kopie in deiner **privaten** iCloud-Datenbank, damit du ihn auf ein neues Gerät mitnehmen kannst. Wir sehen ihn nicht.
 - Käufe laufen über den App Store. Die App erfährt nur, ob ein Abo aktiv ist.
 
 Alles Weitere: **[Datenschutzerklärung](https://mosaik114.github.io/loratu-rechtliches/datenschutz.html)**

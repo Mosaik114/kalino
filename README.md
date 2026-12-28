@@ -6,6 +6,8 @@
 
 Learn Arabic or German on your iPhone with short animated lessons.
 
+**[Get Kalino on the App Store](https://apps.apple.com/app/id6828751388)**
+
 English · [Deutsch](README.de.md)
 
 </div>
@@ -35,7 +37,7 @@ Once you know your first words, you build whole sentences from word tiles. The l
 
 There are no ads and no music, only quiet sounds and the narrator's voice. Kalino doesn't send nagging notifications.
 
-You level up, keep a daily streak and collect learning coins. Coins cannot be bought; you spend them in the bazaar to dress up Nuqta, and nothing there is left to chance. In graded exercises you have up to three lives, and one comes back every two hours.
+You level up, keep a daily streak and collect learning coins. Coins cannot be bought; you spend them in the bazaar to dress up Nuqta, and nothing there is left to chance. In graded exercises you have up to three lives. If you run out, the first one is back after two hours.
 
 When Kalino is first opened, it asks whether a child or an adult is learning. Children never see subscription offers, and purchases are behind a parental gate.
 
@@ -53,11 +55,11 @@ The full [privacy policy](https://mosaik114.github.io/loratu-rechtliches/datensc
 
 ## Status
 
-Kalino is in beta on TestFlight. The App Store release is being prepared. The app is made for iPhone.
+Kalino is available for iPhone on the [App Store](https://apps.apple.com/app/id6828751388). It needs iOS 26.4 or later.
 
 ## Technical notes
 
-Kalino is a native app written in Swift and SwiftUI. Progress is stored with SwiftData and synced through CloudKit, and purchases use StoreKit 2. The world and its characters are drawn in code. Lesson content is kept apart from the app code, so adding a language pair is mostly a matter of content, not code.
+Since version 1.1.0 Kalino is built with Flutter, with a small Swift plugin for sound, purchases (StoreKit 2) and iCloud sync (CloudKit). Earlier versions were written in SwiftUI. The world and its characters are drawn in code. Lesson content is kept apart from the app code, so adding a language pair is mostly a matter of content, not code.
 
 This repository holds only this page and its images. The source code is private.
 

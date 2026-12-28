@@ -6,6 +6,8 @@
 
 Arabisch oder Deutsch auf dem iPhone lernen, mit kurzen Lektionen wie im Trickfilm.
 
+**[Kalino im App Store laden](https://apps.apple.com/app/id6828751388)**
+
 [English](README.md) · Deutsch
 
 </div>
@@ -35,7 +37,7 @@ Mit den ersten Wörtern baust du bald ganze Sätze aus Wortsteinen. In der Bibli
 
 Es gibt keine Werbung und keine Musik, nur leise Geräusche und die Erzählstimme. Kalino schickt keine drängelnden Mitteilungen.
 
-Du steigst im Level auf, hältst deine Tagesserie und sammelst Lernmünzen. Münzen kann man nicht kaufen. Du gibst sie im Basar aus, um Nuqta neu einzukleiden, und nichts dort hängt vom Zufall ab. In bewerteten Übungen hast du bis zu drei Leben, alle zwei Stunden kommt eins zurück.
+Du steigst im Level auf, hältst deine Tagesserie und sammelst Lernmünzen. Münzen kann man nicht kaufen. Du gibst sie im Basar aus, um Nuqta neu einzukleiden, und nichts dort hängt vom Zufall ab. In bewerteten Übungen hast du bis zu drei Leben. Sind alle verbraucht, ist das erste nach zwei Stunden wieder da.
 
 Beim ersten Start fragt Kalino, ob ein Kind oder ein Erwachsener lernt. Kinder sehen keine Abo-Angebote, und Käufe liegen hinter einer Elternschranke.
 
@@ -53,11 +55,11 @@ Alles Weitere steht in der [Datenschutzerklärung](https://mosaik114.github.io/l
 
 ## Stand
 
-Kalino läuft derzeit als Beta über TestFlight. Die Veröffentlichung im App Store wird vorbereitet. Die App ist für das iPhone gemacht.
+Kalino gibt es für das iPhone im [App Store](https://apps.apple.com/app/id6828751388), ab iOS 26.4.
 
 ## Technik
 
-Kalino ist eine native App in Swift und SwiftUI. Der Lernstand wird mit SwiftData gespeichert und über CloudKit abgeglichen, Käufe nutzen StoreKit 2. Welt und Figuren sind im Code gezeichnet. Die Lerninhalte liegen getrennt vom Code, ein neues Sprachpaar ist daher vor allem neuer Inhalt und kaum neuer Code.
+Seit Version 1.1.0 ist Kalino mit Flutter gebaut, dazu kommt ein kleines Swift-Plugin für Ton, Käufe (StoreKit 2) und den Abgleich über iCloud (CloudKit). Frühere Versionen waren in SwiftUI geschrieben. Welt und Figuren sind im Code gezeichnet. Die Lerninhalte liegen getrennt vom Code, ein neues Sprachpaar ist daher vor allem neuer Inhalt und kaum neuer Code.
 
 Dieses Repository enthält nur diese Seite und ihre Bilder. Der Quellcode ist privat.
 
